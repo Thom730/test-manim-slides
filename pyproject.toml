@@ -1,0 +1,6 @@
+[project]
+name = "test-manim-slides"
+version = "0.1.0"
+dependencies = [
+    "manim-slides>=5.7.1",
+]
